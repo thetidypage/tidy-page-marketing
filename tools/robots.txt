@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thetidypage.github.io/tidy-page-marketing/sitemap.xml
